@@ -22,7 +22,7 @@
         </form>
 
         <p class="auth-foot">
-            Demo account: <strong>demo@workflow.test</strong> / <strong>password</strong>.
+            Demo accounts: <strong>demo@workflow.test</strong> and <strong>admin@workflow.test</strong> / <strong>password</strong>.
             New here? <a href="{{ route('register') }}">Create an account</a>.
         </p>
     </div>
